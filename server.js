@@ -374,6 +374,7 @@ process.on('uncaughtException', err => console.error('Uncaught Exception:', err)
 process.on('unhandledRejection', reason => console.error('Unhandled Rejection:', reason));
 
 app.listen(PORT, () => {
-  console.log(`\n🚀 Findly running on http://localhost:${PORT}`);
-  console.log(`☁️  Pure Cloud-First → Firestore | No AI\n`);
+  console.log(`Findly running on port ${PORT}`);
+  // console.log(`\n🚀 Findly running on http://localhost:${PORT}`);
+  // console.log(`☁️  Pure Cloud-First → Firestore | No AI\n`);
 });
